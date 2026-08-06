@@ -5,9 +5,6 @@
 ###
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/alexis-marechal-brix-ba11443b5/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  </a>
   <a href="mailto:michalex37@proton.me" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Mail&logo=gmail&label=&color=purple&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gmail logo"  />
   </a>
