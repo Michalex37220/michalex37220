@@ -35,7 +35,7 @@
 
 ###
 
-<p align="left"><br><br>- 🔭 I’m working on 42<br>- 📚 I'm currently learning C<br>- ⚡ In my free time I try to build some project to help beginner linux users</p>
+<p align="left"><br><br>- 🔭 I’m working on Salvage OS<br>- 📚 I'm currently learning C<br>- ⚡ In my free time I try to build some project to help beginner linux users</p>
 
 ###
 
