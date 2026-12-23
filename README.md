@@ -10,10 +10,7 @@
   </a>
   <a href="https://discord.com/users/1077708151526273024" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="discord logo"  />
-   
   </a>
-  <a href="canigetsomeburger@jabber.fr" target="_blank">
-  <img src=>
   </a>
   </a>
 </div>
@@ -101,13 +98,3 @@
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=michalex37220&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
 </div>
-
-###
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/michalex37220/michalex37220/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/michalex37220/michalex37220/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/michalex37220/michalex37220/output/pacman-contribution-graph.svg">
-</picture>
-
-###
