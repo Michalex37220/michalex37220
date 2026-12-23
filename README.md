@@ -10,12 +10,11 @@
   </a>
   <a href="https://discord.com/users/1077708151526273024" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="discord logo"  />
+   
   </a>
-  <a href="https://gitlab.com/can_i_get_some_burger" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=GitLab&logo=gitlab&label=&color=FC6D26&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gitlab logo"  />
+  <a href="canigetsomeburger@jabber.fr" target="_blank">
+  <img src=>
   </a>
-  <a href="@can_i_get_some_burger:matrix.org" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Add%20me%20on%20Matrix&logo=matrix&label=&color=000000&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="matrix logo"  />
   </a>
 </div>
 
@@ -34,8 +33,10 @@
 <h3 align="left">👩‍💻  About Me</h3>
 
 ###
-
-<p align="left"><br><br>- 🔭 I’m working on Carthage (not released yet)<br>- 📚 I'm currently learning C<br>- ⚡ In my free time I try to build some project to help beginner linux users</p>
+<p align="left"><br><br>- 🔭 I’m working on Carthage (not released yet)<br>
+- 📚 I'm currently learning C<br>
+-  🔐 I love <a href="canigetsomeburger@jabber.fr">XMPP</a>
+</p>
 
 ###
 
